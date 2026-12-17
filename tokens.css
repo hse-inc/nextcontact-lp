@@ -39,7 +39,7 @@
   
   --fs-min: 13px;
   
-  --fs-base: clamp(var(--fs-min), min(2.2dvh, 3.75vw), 15px);
+  --fs-base: clamp(var(--fs-min), min(2.2dvh, 4.2vw), 16.5px);   
   --fs-ui: max(var(--fs-min), 13px);   
   --fs-input: 16px;                     
   --fw-body: 500;                
