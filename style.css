@@ -189,8 +189,8 @@
 @keyframes in-gauge { to { scale: 0.9 1; } }
 
 #p3 { background: var(--color-deep); }
-.slash { position: relative; flex-shrink: 0; margin: 0; margin-inline: calc(var(--gutter) * -1); height: min(19dvh, 10em); }
-.slash img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; display: block; clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); }
+.slash { position: relative; flex: 1 1 min(16dvh, 10em); min-height: min(16dvh, 10em); max-height: 38dvh; margin: 0; margin-inline: calc(var(--gutter) * -1); }
+.slash img { width: 100%; height: 100%; object-fit: cover; object-position: 82% 58%; display: block; clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); }
 .slash::after { content: ""; position: absolute; inset: 0; background: var(--color-accent); clip-path: polygon(0 100%, 100% 68%, 100% 74%, 0 106%); scale: 0 1; transform-origin: 0 50%; }
 .slash.is-on::after { animation: in-rule 0.9s var(--ease-out) 0.3s both; }
 
