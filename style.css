@@ -206,6 +206,7 @@
 
 .punch { font-weight: 700; font-size: 1.2em; line-height: var(--lh-head); }
 .punch .big-em { font-size: 1.5em; }
+.next { letter-spacing: 0.08em; }   
 .punch--one { white-space: nowrap; font-size: min(calc((min(100vw, var(--col)) - 2 * var(--gutter)) / 19.6), 1.2em); }   
 .punch--one .big-em { font-size: 1.3em; }
 
