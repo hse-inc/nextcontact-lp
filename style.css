@@ -94,7 +94,7 @@
 #p3 .bgv__img { object-position: 78% 50%; }
 .photo-card--wide img { object-position: 50% 30%; }
 .up-list { position: relative; list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-1); font-weight: 700; line-height: var(--lh-head); --em: var(--color-em); }
-.up-list li { position: relative; width: var(--w); padding: var(--box-py-l) var(--box-px-l); padding-left: 3.3em; border-radius: var(--radius-pill); background: var(--color-main); color: var(--color-on-dark); box-shadow: 0.28em 0.28em 0 var(--color-accent); rotate: -1.5deg; }   
+.up-list li { position: relative; width: var(--w); padding: var(--box-py-l) var(--box-px-l); padding-left: 3.3em; border-radius: var(--radius-pill); background: var(--color-main); color: var(--color-on-dark); box-shadow: 0.28em 0.28em 0 var(--color-accent); rotate: -1.5deg; transform-origin: 0 50%; }   
 .up-list li:nth-child(1) { --w: 72%; --pb: 0.8em; }
 .up-list li:nth-child(2) { --w: 84%; --pb: 0.6em; }
 .up-list li:nth-child(3) { --w: 97%; --pb: 0.4em; }
@@ -107,7 +107,7 @@
 
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-1); }
 .card { padding: var(--box-py) var(--box-px-l); border-radius: var(--radius-card); background: var(--glass-deep); border: 1px solid var(--glass-line); font-weight: 700; line-height: var(--lh-head); }
-.card--boss { border-color: var(--color-accent); }
+.card--boss { border-color: var(--color-accent); padding-top: calc(var(--box-py) + 0.55em); }   
 
 .boss { position: relative; display: inline-block; font-size: 1.25em; }
 .boss::before { content: ""; position: absolute; left: -0.1em; top: -0.5em; width: 1em; height: 0.66em; background: var(--color-accent); clip-path: polygon(0 20%, 26% 58%, 50% 0, 74% 58%, 100% 20%, 88% 100%, 12% 100%); rotate: -16deg; animation: fx-bob 1.6s ease-in-out infinite alternate; }
