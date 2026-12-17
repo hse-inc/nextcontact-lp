@@ -99,10 +99,7 @@
 .up-list li:nth-child(2) { --w: 84%; --pb: 0.6em; }
 .up-list li:nth-child(3) { --w: 97%; --pb: 0.4em; }
 .up-list li::before { content: ""; position: absolute; left: 0.55em; top: calc(50% - 1em); box-sizing: border-box; width: 2em; height: 2em; padding: var(--pb) 0; border-radius: 50%; background: conic-gradient(from 135deg at 50% 0, var(--color-accent) 90deg, transparent 0) 50% 0 / 0.8em 0.4em repeat-y content-box, var(--color-on-dark) padding-box; }
-.ask { position: relative; font-weight: 700; font-size: 1.1em; line-height: var(--lh-head); text-align: center; padding: var(--sp-h) var(--box-px) var(--box-py-l); border-radius: var(--radius-card); background: var(--color-pale); }   
-.ask::before, .ask::after { content: ""; position: absolute; top: -0.5em; width: 3px; height: 1.3em; border-radius: var(--radius-pill); background: var(--color-accent); }
-.ask::before { left: 9%; rotate: -32deg; }
-.ask::after { right: 9%; rotate: 32deg; }
+.ask { position: relative; font-weight: 700; font-size: 1.1em; line-height: var(--lh-head); text-align: center; padding: var(--box-py-l) var(--box-px); border-radius: var(--radius-card); background: var(--color-pale); }   
 .hd--one { white-space: nowrap; font-size: min(calc((min(100vw, var(--col)) - 2 * var(--gutter)) / 15.9), 4.6dvh); }   
 .pop { display: inline-block; margin-inline: 0.12em; padding: 0 0.22em; border-radius: var(--radius-s); background: var(--bg-accent); color: var(--color-on-dark); }
 .hd--two { font-size: min(calc((min(100vw, var(--col)) - 2 * var(--gutter)) / 14.6), 4.4dvh); }   
