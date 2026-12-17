@@ -216,7 +216,7 @@
 @keyframes in-gauge { to { scale: 0.9 1; } }
 
 #p3 { background: var(--color-deep); }
-.slash { position: relative; flex: 1 1 min(16dvh, 10em); min-height: min(16dvh, 10em); max-height: 38dvh; margin: 0; margin-inline: calc(var(--gutter) * -1); container-type: size; overflow: hidden; clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); }
+.slash { position: relative; flex: 1 1 min(16dvh, 10em); min-height: min(16dvh, 10em); max-height: 38dvh; margin: 0; margin-top: calc(var(--pad-y) * -1); margin-inline: calc(var(--gutter) * -1); container-type: size; overflow: hidden; clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); }
 .slash img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 66%; display: block; scale: -1.75 1.75; transform-origin: 76% 66%; translate: -34% -3%; }   
 
 .head--num { position: relative; }
