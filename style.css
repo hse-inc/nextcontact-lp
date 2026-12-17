@@ -59,6 +59,7 @@
 
 .photo-card { margin: 0; width: 100%; flex: 1 1 min(22dvh, 13em); min-height: min(22dvh, 13em); max-height: 42dvh; border-radius: var(--radius-card); overflow: hidden; }   
 .photo-card img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; display: block; }
+#p2 .photo-card img { object-position: 50% 32%; }   
 .paybox { list-style: none; margin: 0; display: grid; gap: var(--sp-1); padding: var(--box-py-l) var(--box-px-l); border: 1px solid var(--glass-line); border-left: 4px solid var(--color-accent); border-radius: var(--radius-s); background: var(--glass-deep); }   
 .paybox__item { font-weight: 700; line-height: 1.5; }
 .paybox__num { display: inline-flex; align-items: baseline; gap: 0.15em; }
