@@ -20,6 +20,9 @@
   --veil-flat: rgb(15 18 32 / 0.78);  
   --glass: rgb(252 252 252 / 0.08);   
   --glass-line: rgb(252 252 252 / 0.32);
+  --card-90: rgb(30 36 66 / 0.9);       
+  --bubble: #1b2142;                    
+  --fx-stroke-hi: rgb(134 216 234 / 0.62); 
   --glass-deep: rgb(20 24 56 / 0.62);  
 
   --fx-line: rgb(134 216 234 / 0.1);     
