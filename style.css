@@ -8,10 +8,9 @@
 .hd { font-family: var(--font-head); font-weight: 700; font-size: min(7.6vw, 4.4dvh, 2em); line-height: var(--lh-head); letter-spacing: 0.02em; }
 .head { display: grid; gap: var(--sp-1); }
 .txt { display: grid; gap: var(--sp-1); }
-.txt .body { line-height: var(--lh-head); text-wrap: balance; }   
-.pg-center .en-label { justify-content: center; }
-.pg-center :is(.hd, .fv__catch .ln, .press) { margin-inline: auto; }
-.pg-center .body { text-wrap: balance; }
+.txt .body { line-height: var(--lh-head); text-wrap: balance; }
+.pg-center :is(.hd, .punch) { margin-inline: auto; }
+.pg-center .hd::after { margin-inline: auto; }   
 .kw { font-weight: 700; white-space: nowrap; }   
 .em { color: var(--em, var(--color-em)); }
 .page[data-tone="light"] { --em: var(--color-main-2); }   
@@ -31,7 +30,7 @@
 
 .pg-fv::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: linear-gradient(115deg, transparent 0 40%, var(--color-em) 40% 40.3%, transparent 40.3% 41.6%, var(--color-accent) 41.6% 43.2%, transparent 43.2% 44.4%, var(--color-on-dark) 44.4% 44.8%, transparent 44.8% 46%, var(--color-accent) 46% 50%, var(--color-deep) 50% 100%) 100% 0 / 460% 100% no-repeat; transition: background-position 1.15s cubic-bezier(0.7, 0, 0.2, 1); }
 .pg-fv.is-active::after { background-position: 0 0; }
-.fv__body { display: grid; gap: var(--sp-h); justify-items: center; }
+.fv__body { display: grid; gap: var(--sp-h); }
 .fv__catch { font-family: var(--font-head); font-weight: 700; font-size: min(10.6vw, 6.4dvh, 46px); line-height: var(--lh-head); letter-spacing: 0.02em; }
 .fv__catch .ln { display: block; }
 .fv__rule { display: block; height: 1px; width: 100%; background: var(--color-on-dark-line); }
@@ -82,7 +81,7 @@
 .tri__item { display: grid; justify-items: center; gap: var(--sp-p); padding: var(--sp-g) var(--box-px); border: 1px solid var(--glass-line); border-radius: var(--radius-card); background: var(--card-90); font-weight: 700; line-height: 1; }
 .tri__ico { width: 2.8em; height: 2.8em; color: var(--color-on-dark); }
 
-.goal { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-1) var(--sp-h); }
+.goal { display: grid; grid-template-columns: auto auto; justify-content: center; justify-items: center; gap: var(--sp-1) var(--sp-g); }
 .goal > .body { grid-column: 1 / -1; }
 .stat { display: grid; gap: 0; margin: 0; font-weight: 700; position: relative; width: fit-content; }
 .stat__n { display: inline-flex; align-items: baseline; }
@@ -91,7 +90,7 @@
 @keyframes in-fill { to { background-position: 0 100%; } }
 .close-l { font-weight: 700; font-size: 1.12em; line-height: var(--lh-head); padding: var(--box-py-l) var(--box-px-l); border-radius: var(--radius-s); background: var(--bg-accent); --em: var(--color-on-dark); }   
 .close-l .ln { display: block; }
-#p6 .close-l { text-align: center; }
+.pg-center .close-l, #p6 .close-l { text-align: center; }
 
 .photo-card--wide { flex-basis: min(19dvh, 11em); min-height: min(19dvh, 11em); max-height: 36dvh; }
 #p3 .bgv__img { object-position: 78% 50%; }
@@ -107,7 +106,8 @@
 .ask::before { left: 9%; rotate: -32deg; }
 .ask::after { right: 9%; rotate: 32deg; }
 .hd--one { white-space: nowrap; font-size: min(calc((min(100vw, var(--col)) - 2 * var(--gutter)) / 15.9), 4.6dvh); }   
-.pop { display: inline-block; margin-inline: 0.12em; padding: 0 0.22em; border-radius: var(--radius-s); background: var(--bg-accent); color: var(--color-on-dark); rotate: -3deg; }
+.pop { display: inline-block; margin-inline: 0.12em; padding: 0 0.22em; border-radius: var(--radius-s); background: var(--bg-accent); color: var(--color-on-dark); }
+.hd--two { font-size: min(calc((min(100vw, var(--col)) - 2 * var(--gutter)) / 14.6), 4.4dvh); }   
 .ask .ln { display: block; }
 
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-1); }
@@ -197,7 +197,7 @@
 .form__submit::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 42%, var(--glass-line) 50%, transparent 58%) 130% 0 / 300% 100% no-repeat; animation: fx-shine 3s ease-in-out infinite; }
 
 @media (prefers-reduced-motion: reduce) {
-  .bgv__img, .fx::before, .fx::after, .fx__num::before, .fx__st::before, .fx__ring::before, .tri__ico, .boss::before, .press, .press::before, .form__submit::after { animation: none; }
+  .bgv__img, .fx::before, .fx::after, .fx__num::before, .fx__st::before, .fx__ring::before, .head--num::before, .tri__ico, .boss::before, .press, .press::before, .form__submit::after { animation: none; }
 }
 
 :is(.body, .fv__close, .punch, .ask) .kw { background: linear-gradient(transparent 64%, var(--fx-glow) 64%) no-repeat 0 0 / 0% 100%; }
@@ -220,7 +220,9 @@
 #p3 { background: var(--color-deep); }
 .slash { position: relative; flex: 1 1 min(16dvh, 10em); min-height: min(16dvh, 10em); max-height: 38dvh; margin: 0; margin-inline: calc(var(--gutter) * -1); container-type: size; overflow: hidden; clip-path: polygon(0 0, 100% 0, 100% 68%, 0 100%); }
 .slash img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 66%; display: block; scale: -1.75 1.75; transform-origin: 76% 66%; translate: -34% -3%; }   
-.slash::before { content: attr(data-n); position: absolute; z-index: 1; right: var(--gutter); top: var(--sp-1); font-family: var(--font-en); font-weight: 800; font-size: min(31vw, 50cqh, 132px); line-height: 1; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 2px var(--color-on-dark); }
+
+.head--num { position: relative; }
+.head--num::before { content: attr(data-n); position: absolute; z-index: -1; right: calc(var(--gutter) * -1); top: -0.12em; font-family: var(--font-en); font-weight: 800; font-size: min(52vw, 30dvh, 250px); line-height: 1; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 1.5px var(--fx-stroke); animation: fx-float 6s ease-in-out infinite alternate; pointer-events: none; }
 .slash::after { content: ""; position: absolute; inset: 0; z-index: 1; background: var(--color-accent); clip-path: polygon(0 93%, 100% 61%, 100% 68%, 0 100%); scale: 0 1; transform-origin: 0 50%; }
 .slash.is-on::after { animation: in-rule 0.9s var(--ease-out) 0.3s both; }
 
